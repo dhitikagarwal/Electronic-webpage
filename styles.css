@@ -1,0 +1,91 @@
+body{
+font-family:Ink Free;
+background-color:lightblue;
+margin:0;
+padding:0;
+}
+header{
+color:white;
+text-align:center;
+padding:10px 0;
+}
+section{
+margin:20px;
+padding:20px;
+background-color:lightgreen;
+box-shadow:0 10px 15px rgba(0,0,0,0.99);
+}
+.container{
+display:flex-inline;
+gap:5px;
+background-color:lightblue;
+text-align:center !important;
+}
+.box{
+display:flex;
+background-color:green;
+color:white;
+margin:10px;
+border-radius:5px;
+width:310px;
+padding:10px !important;
+border:1px solid #ddd;
+border-radius:5px;
+text-align:center !important;
+background-color:lightyellow;
+padding-right:5px !important;
+}
+h1,h2{
+color:white;
+font-family:Ink Free;
+text-align:center !important;
+}
+.products{
+display:flex;
+justify-content:space-around;
+gap:20px;
+background-color:lightpink;
+}
+.box img{
+width:300px;
+height:300px;
+transition: transform 0.8s;
+border:2px dashed blue;
+}
+.box:hover img{
+transform:scale(1.1);
+}
+footer{
+background:linear-gradient(to right,lightblue,purple);
+color:white;
+text-align:center;
+padding:10px 0;
+}
+.h2{
+background:linear-gradient(to right,rgb(70, 163, 137),rgb(0, 0, 0));
+color:white !important;
+text-align: center;
+padding:10px 0;
+}
+.title{
+background:linear-gradient(to right,yellow,red);
+color:white;
+text-align:center;
+padding:10px 0;  
+}
+.contact{
+background-color:lightyellow;
+text-align:center;
+margin-top:20px;
+}
+.contact a{
+padding:10px 20px;
+background-color:yellow;
+color:black;
+text-decoration:none;
+border-radius:5px;
+transition:background-color 0.3s;
+}
+.contact a:hover{
+background-color:cyan;
+}
